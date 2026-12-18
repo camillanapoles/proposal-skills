@@ -1,16 +1,16 @@
 {
-  "name": "chwezi-proposal",
-  "owner": { "name": "Peter Bamuhigire", "email": "peter.bamuhigire@gmail.com" },
-  "metadata": { "description": "Chwezi proposal engine — consulting proposals, Expressions of Interest, and procurement/tender responses for the East & Central African market" },
+  "name": "proposal-engine",
+  "owner": { "name": "Plcnmfs", "email": "cnmfs.dev@gmail.com" },
+  "metadata": { "description": "Proposal Engine — consulting proposals, Expressions of Interest, and procurement/tender responses for the East & Central African market" },
   "plugins": [
     {
       "name": "proposal",
       "source": "./",
       "description": "115 skills for proposal strategy, EOI and tender response structure, compliance matrices, pricing narratives, and bid red-teaming",
       "version": "1.1.0",
-      "author": { "name": "Peter Bamuhigire" },
-      "homepage": "https://github.com/peterbamuhigire/proposal-skills",
-      "repository": "https://github.com/peterbamuhigire/proposal-skills",
+      "author": { "name": "cnmfs" },
+      "homepage": "https://github.com/camillanapoles/proposal-skills",
+      "repository": "https://github.com/camillanapoles/proposal-skills",
       "license": "MIT",
       "keywords": ["proposals", "tender", "procurement", "eoi", "bid", "consulting"],
       "category": "consulting",
